@@ -26,7 +26,6 @@
         <div class="hidden md:flex items-center gap-8 text-sm font-medium text-on-surface-variant">
           <a href="#experience" class="nav-link hover:text-primary transition-colors">Experience</a>
           <a href="#work" class="nav-link hover:text-primary transition-colors">Projects</a>
-          <a href="#skills" class="nav-link hover:text-primary transition-colors">Skills</a>
           <a href="#about" class="nav-link hover:text-primary transition-colors">About</a>
           <a href="personal.html" class="nav-link hover:text-primary transition-colors">Beyond Work</a>
           <a href="https://linkedin.com/in/brigham-chen-pai-han" target="_blank" rel="noreferrer" class="bg-primary text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-primary-container transition-all active:scale-95">
@@ -40,7 +39,6 @@
       <div id="mobile-menu" class="mobile-menu">
         <a href="#experience">Experience</a>
         <a href="#work">Projects</a>
-        <a href="#skills">Skills</a>
         <a href="#about">About</a>
         <a href="personal.html">Beyond Work</a>
         <a href="https://linkedin.com/in/brigham-chen-pai-han" target="_blank" rel="noreferrer">LinkedIn ↗</a>
@@ -180,6 +178,23 @@
           </div>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
             <article class="project-card reveal">
+              <div class="project-icon"><i data-lucide="search" class="w-6 h-6"></i></div>
+              <h3 class="text-2xl font-bold mb-4">221B Baker Street</h3>
+              <p class="desc text-on-surface-variant mb-8 leading-relaxed">Sherlock Holmes's street in 3D, in the browser: a wet Victorian night (or dusk, or day) with gaslight, rain and fog, a hansom cab with a harnessed horse, and the sitting room up the seventeen steps, which you can walk into. The room has a working mirror, firelight and its own reflections; the horse's coat, mane and harness are built onto its skeleton so it still moves.</p>
+              <div class="flex flex-wrap gap-2 mb-8">
+                <span class="tag">JavaScript</span><span class="tag">three.js</span><span class="tag">WebGL</span><span class="tag">GLSL</span><span class="tag">3D</span>
+              </div>
+              <div class="project-links">
+                <a href="https://brigham4210.github.io/SherlockHolmes/" target="_blank" rel="noreferrer" class="inline-flex items-center gap-2 text-primary font-bold text-sm hover:underline">
+                  <i data-lucide="external-link" class="w-4 h-4"></i> Live site
+                </a>
+                <a href="https://github.com/brigham4210/SherlockHolmes" target="_blank" rel="noreferrer" class="inline-flex items-center gap-2 text-primary font-bold text-sm hover:underline">
+                  <svg class="w-4 h-4" aria-hidden="true"><use href="#i-github" /></svg> Source code
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
               <div class="project-icon"><i data-lucide="gavel" class="w-6 h-6"></i></div>
               <h3 class="text-2xl font-bold mb-4">Probation</h3>
               <p class="desc text-on-surface-variant mb-8 leading-relaxed">A real-time multiplayer party board game in the browser: a judge draws fill-in-the-blank cards, players answer, and a jury votes on who is guilty. Rooms sync live over WebSockets, guests can play without an account, and players can rejoin after closing their browser. The game rules are covered by automated tests.</p>
@@ -244,37 +259,6 @@
         </div>
       </section>
 
-      <!-- Skills -->
-      <section id="skills" class="skills-section py-32 text-white">
-        <div class="relative max-w-7xl mx-auto px-6">
-          <div class="reveal mb-20 text-center">
-            <p class="eyebrow light">Toolkit</p>
-            <h2 class="font-headline text-4xl font-bold mb-4">Technical Skills</h2>
-            <p class="text-slate-400">Tools and technologies I use to build and test.</p>
-          </div>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div class="skill-group reveal">
-              <h3 class="font-headline text-xl font-bold mb-8 flex items-center gap-3"><span class="icon"><i data-lucide="code-2" class="w-5 h-5"></i></span> Languages</h3>
-              <div class="flex flex-wrap gap-3">
-                <span class="skill">Python</span><span class="skill">Java</span><span class="skill">SQL</span><span class="skill">JavaScript</span><span class="skill">Kotlin</span><span class="skill">C#</span>
-              </div>
-            </div>
-            <div class="skill-group reveal">
-              <h3 class="font-headline text-xl font-bold mb-8 flex items-center gap-3"><span class="icon"><i data-lucide="terminal" class="w-5 h-5"></i></span> Tools &amp; Platforms</h3>
-              <div class="flex flex-wrap gap-3">
-                <span class="skill">IntelliJ IDEA</span><span class="skill">GitHub</span><span class="skill">Android Studio</span><span class="skill">Bruno</span><span class="skill">Cloudberry Explorer</span><span class="skill">Splunk</span><span class="skill">WebdriverIO</span><span class="skill">AWS S3</span><span class="skill">GitHub Actions</span><span class="skill">React</span><span class="skill">Django</span><span class="skill">Power BI</span><span class="skill">PySpark</span><span class="skill">Claude Code</span><span class="skill">GitHub Copilot</span>
-              </div>
-            </div>
-            <div class="skill-group reveal">
-              <h3 class="font-headline text-xl font-bold mb-8 flex items-center gap-3"><span class="icon"><i data-lucide="layers" class="w-5 h-5"></i></span> Core Concepts</h3>
-              <div class="flex flex-wrap gap-3">
-                <span class="skill">Object-oriented design</span><span class="skill">Data Analysis</span><span class="skill">Unit Testing</span><span class="skill">Machine Learning</span><span class="skill">Agile</span><span class="skill">CI/CD</span><span class="skill">API Testing</span><span class="skill">Integration Testing</span><span class="skill">AI-Assisted Development</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <!-- About -->
       <section id="about" class="section-alt py-32">
         <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
@@ -316,7 +300,7 @@
         <a href="personal.html" class="beyond-strip reveal max-w-7xl mx-auto">
           <div>
             <p class="eyebrow">Beyond Work</p>
-            <p class="font-headline text-2xl font-bold">I also make NBA breakdown videos, design collectible cards, and build my dream rooms in 3D.</p>
+            <p class="font-headline text-2xl font-bold">I also make NBA breakdown videos, design collectible cards, and build rooms and scenes in 3D.</p>
           </div>
           <span class="beyond-arrow" aria-hidden="true"><i data-lucide="arrow-right" class="w-5 h-5"></i></span>
         </a>

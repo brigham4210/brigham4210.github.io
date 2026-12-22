@@ -37,6 +37,7 @@ full-stack and Android apps.
 
 ## Projects
 
+- **[221B Baker Street](https://brigham4210.github.io/SherlockHolmes/)**: Sherlock Holmes's street and sitting room in 3D in the browser, with gaslight, rain, a hansom cab and a walkable interior. *JavaScript, three.js, WebGL*
 - **[Probation](https://brigham4210.github.io/#work)**: real-time multiplayer party game in the browser. Rooms sync over WebSockets, guests can play without an account, and players can rejoin after closing the tab. Game rules are covered by automated tests. *Python, Django, Django Channels, SQLite*
 - **[HobbyCards](https://brigham4210.github.io/hobbycards/privacy-policy.html)**: Android app for swapping contact cards by NFC tap or QR code, with all data kept on the phone. Tagged releases build a signed bundle and upload it to Google Play through GitHub Actions. *Kotlin, Jetpack Compose, ML Kit*
 - **[PriceGuesser](https://github.com/brigham4210/priceguesser)**: Flask game where players guess prices of live real estate listings, with filters and a fallback when filters return nothing. *Python, Flask, BeautifulSoup*
